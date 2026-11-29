@@ -1,0 +1,9 @@
+{
+  "name": "claoude pc",
+  "image": "mcr.microsoft.com/devcontainer/base:ubuntu",
+  "features": {
+    "ghcr.io/devcontainer/features/desktop-lite:1": {}
+  },
+"forwardPorts": [6080],
+"hostRequirments": { "cpus": 4 }
+}
